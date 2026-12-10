@@ -32,6 +32,7 @@ Based in La Fortuna, Costa Rica
 | [`meshnet-2`](https://github.com/xmrtdao/meshnet-2) | ZetaChain mesh mining infrastructure — contracts, Python backend, React frontend, Eliza agents | Solidity, Python, TypeScript, Hardhat |
 | [`eliza-interface`](https://github.com/xmrtdao/eliza-interface) | Front-end interface with Eliza AI for XMRT DAO | React, TypeScript, Vite, Tailwind, Supabase |
 | [`mobilemonero`](https://github.com/xmrtdao/mobilemonero) | Mobile Monero mining app & decentralized banking platform | React Native, Python, Rust |
+| [`dapp-genie-factory`](https://github.com/xmrtdao/dapp-genie-factory) | **🧞 No-code Polygon dApp builder** — guided Termux wizard creates complete dApps (Basic/NFT/Token/DAO) | TypeScript, Hardhat, React, Tailwind |
 
 ### Products & Services
 | Repo | Description |
