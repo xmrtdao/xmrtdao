@@ -1,4 +1,4 @@
-# XMRT DAO
+# JOSEPH ANDREW LEE PRESENTS: XMRT DAO
 
 **Decentralized Monero mining ecosystem. Hardware + software + agent-driven operations.**
 
